@@ -1,66 +1,124 @@
 # Hi, I'm Abhisek Gupta 👋
 
-Full-Stack Developer building AI-native SaaS products — Next.js, FastAPI, and infrastructure designed around AI from day one.
+### AI Engineer · Backend Engineer · Full-Stack Product Engineer
 
-Based in Nepal 🇳🇵 — Open to remote opportunities worldwide.
+I build AI-native products and backend systems — from agent workflows and asynchronous processing to evaluation, infrastructure, and user-facing applications.
 
----
+I care about more than making an AI demo work. I focus on the engineering around it: reliable workflows, structured data, validation, testing, security boundaries, and deployment.
 
-## 🚀 Flagship Project
-
-### [Cognora](https://cognora-frontend.abhisekgupta7.com.np) — Multilingual AI Tutor for LMS Platforms
-
-A student can ask Cognora to explain a concept — in English, Hindi, or Nepali — and get a real answer, generated quizzes, automatic evaluation, and a performance report in their inbox.
-
-**Architecture:** 4 services — Next.js frontend, FastAPI backend, a dedicated worker, and Redis as the job queue. Long-running AI tasks (transcript processing, quiz generation) run async via the worker so the API never blocks on slow operations.
-
-**Stack:** Next.js · FastAPI · Docker · Redis · AWS EC2 · CI/CD pipelines
-
-**Repo:** [github.com/abhisekgupta7/Cognora](https://github.com/abhisekgupta7/Cognora)
+📍 Nepal · Open to remote engineering opportunities worldwide.
 
 ---
 
-## 📦 More Projects
+## 🚀 Featured Projects
 
-### [OpScale](https://opscale-roan.vercel.app) — AI-Powered Wholesale Operations Platform
-`Next.js` `TypeScript` `PostgreSQL` `LangGraph` `FastAPI` `Railway`
+### 1. AI Delivery Engineer — AI-Powered GitHub App
 
-A LangGraph AI agent with 5 business intelligence tools — dealers query overdue payments, revenue, and sales data in plain English. FastAPI backend streams responses to Next.js via SSE.
+An AI-powered GitHub App that reviews pull requests, investigates CI failures, and proposes code fixes with human approval before opening a fix PR.
 
-### [PayBridge](https://paybridge-docs.vercel.app) — Open Source Payment SDK
-`TypeScript` `Turborepo` `pnpm` `Khalti API`
+**Engineering highlights:**
+- GitHub App integration with webhook verification and idempotent processing.
+- LangGraph-based review workflow with commit-specific repository context.
+- Cross-file dependency analysis and evidence-based finding validation.
+- Human approval tied to the exact proposed patch.
+- Evaluation suite with 44 deliberately constructed pull requests and hidden tests.
 
-Published `@paybridgejs/khalti` on npm — a production-ready TypeScript SDK unifying Nepali payment gateway integration. Two functions (`initiate`/`verify`), full type safety, framework-agnostic. eSewa SDK in progress.
+**Evaluation:** 56/56 bug detections and 54/55 proposed fixes passing hidden checks on the initial evaluation set after improvements. Results are limited to the constructed evaluation dataset.
+
+**Stack:** Python · FastAPI · LangGraph · Gemini · Tree-sitter · PostgreSQL · Next.js · Docker
+
+[Repository](https://github.com/abhisekgupta7/ai-delivery-engineer) · [Evaluation Suite](https://github.com/abhisekgupta7/ai-delivery-engineer/tree/main/backend/evals)
+
+### 2. Cognora — Multilingual AI Tutor
+
+An AI-powered tutoring platform for LMS environments. Students can ask questions in English, Hindi, or Nepali, generate quizzes, receive automated evaluations, and get performance reports.
+
+**Engineering highlights:**
+- Four-service architecture: Next.js frontend, FastAPI backend, background worker, and Redis queue.
+- Asynchronous processing for long-running AI tasks.
+- Docker-based deployment on AWS EC2.
+- CI/CD pipeline and separation of API and worker responsibilities.
+
+**Stack:** Next.js · FastAPI · Redis · Docker · AWS EC2 · CI/CD
+
+[Repository](https://github.com/abhisekgupta7/Cognora)
+
+### 3. OpScale — AI-Powered Wholesale Operations
+
+A B2B wholesale operations platform with AI-assisted business intelligence.
+
+**Engineering highlights:**
+- LangGraph agent with business intelligence tools.
+- Natural-language queries over structured business data.
+- FastAPI backend with Server-Sent Events streaming.
+- Next.js and TypeScript frontend.
+
+**Stack:** Next.js · TypeScript · FastAPI · LangGraph · PostgreSQL
+
+[Backend Repository](https://github.com/abhisekgupta7/AgentFastApi)
+
+### 4. PayBridge — TypeScript Payment SDK
+
+An open-source TypeScript SDK for integrating Khalti payments into JavaScript and TypeScript applications.
+
+**Engineering highlights:**
+- Typed payment initiation and verification workflows.
+- Framework-agnostic SDK design.
+- Package build and distribution through npm.
 
 ```bash
 npm install @paybridgejs/khalti
 ```
 
-**Repo:** [github.com/abhisekgupta7/paybridge](https://github.com/abhisekgupta7/paybridge)
+**Stack:** TypeScript · Node.js · npm · Turborepo · pnpm
+
+[Repository](https://github.com/abhisekgupta7/paybridge) · [npm Package](https://www.npmjs.com/package/@paybridgejs/khalti)
+
+### 5. Intelligent Tourism Agent
+
+A university team project exploring personalized travel planning through AI agents.
+
+**Engineering highlights:**
+- AI-assisted travel planning.
+- Backend and frontend integration.
+- Evaluation of 102 behavioral test cases.
+
+**Stack:** Next.js · FastAPI · PostgreSQL · LangGraph
+
+[Repository](https://github.com/abhisekgupta7/minor-project)
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Technical Skills
 
-**Frontend**
-Next.js (App Router) · React · TypeScript · Tailwind CSS · shadcn/ui · SSE Streaming
-
-**Backend**
-FastAPI (Python) · Node.js · REST APIs · JWT · Clerk · Stripe Webhooks · RBAC
-
-**AI & Agents**
-LangChain · LangGraph · LangSmith · RAG · Agentic AI · OpenAI API · Gemini API
-
-**Infrastructure**
-AWS EC2 · Docker · Redis (job queues) · CI/CD pipelines · Turborepo · Vercel · Railway
-
-**Databases**
-PostgreSQL · Drizzle ORM · Neon · MongoDB — schema design, indexing, query optimization
+| Area | Technologies |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, SQL |
+| Frontend | React, Next.js, Tailwind CSS, shadcn/ui |
+| Backend | FastAPI, Node.js, REST APIs, SSE |
+| AI Engineering | LangGraph, LLM applications, RAG, AI evaluation |
+| Databases | PostgreSQL, Redis, Drizzle ORM, SQLAlchemy |
+| Infrastructure | Docker, AWS EC2, CI/CD, GitHub Actions |
+| Integrations | GitHub Apps, Stripe, Khalti, Clerk |
 
 ---
 
-## 📫 Connect
+## 💼 What I Enjoy Engineering
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abhisekgupta7.com.np-blue?style=flat-square)](https://abhisekgupta7.com.np)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abhisek--gupta-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/abhisek-gupta-205793278/)
-[![Email](https://img.shields.io/badge/Email-abhisekgupta.dev@gmail.com-red?style=flat-square&logo=gmail)](mailto:abhisekgupta.dev@gmail.com)
+- AI agents and LLM-powered applications.
+- Reliable backend architectures and asynchronous systems.
+- Developer tools and automation.
+- Multi-tenant SaaS products.
+- Evaluation, testing, and reliability of AI systems.
+- Building complete product features from requirements to deployment.
+
+---
+
+## 📫 Connect With Me
+
+- **Portfolio:** https://abhisekgupta7.com.np
+- **GitHub:** https://github.com/abhisekgupta7
+- **Email:** abhisekgupta.dev@gmail.com
+
+Open to remote opportunities in AI Engineering, Backend Engineering, and Full-Stack/Product Engineering.
+
